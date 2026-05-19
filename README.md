@@ -48,13 +48,37 @@ The page includes:
    ```bash
    git clone https://github.com/Rupeshgupta1/packers-movers.git
    cd packers-movers
+   
+
+## install dependencies
+npm install Start
+
+## start the development server
+npm run dev
+
+
+## Open your browser and visit
+
+http://localhost:5173
+
+### ✅ Step 2: Verify Your Submission Package
+
+Once you've made the change above, run these git commands to update your repository:
+
+```bash
+git add README.md
+git commit -m "docs: add detailed setup instructions to README"
+git push
+## 
+
+
 
 
 
    packers-movers/
 ├── public/
 ├── src/
-│   ├── components/
+│   ├── components/npm 
 │   │   ├── Navbar.jsx / .css
 │   │   ├── Hero.jsx / .css
 │   │   ├── Services.jsx / .css
