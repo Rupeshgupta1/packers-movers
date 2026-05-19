@@ -1,0 +1,17 @@
+.hero { background: linear-gradient(135deg, #f9fafc 0%, #f0f4fa 100%); }
+.hero-grid { display: flex; align-items: center; gap: 3rem; flex-wrap: wrap; }
+.hero-content { flex: 1; animation: fadeInUp 0.7s ease; }
+.badge { background: #eef2ff; color: #1e3a8a; display: inline-block; padding: 6px 16px; border-radius: 30px; font-size: 0.8rem; font-weight: 600; margin-bottom: 20px; }
+.hero-content h1 { font-size: 3rem; font-weight: 800; line-height: 1.2; margin-bottom: 20px; }
+.hero-content h1 span { color: #f59e0b; }
+.hero-content p { font-size: 1.1rem; color: #334155; margin-bottom: 30px; }
+.hero-buttons { display: flex; gap: 16px; flex-wrap: wrap; }
+.btn-primary { background: #1e3a8a; color: white; padding: 12px 28px; border-radius: 40px; font-weight: 600; text-decoration: none; transition: all 0.2s; display: inline-block; }
+.btn-primary:hover { background: #0f2b6d; transform: translateY(-3px); }
+.btn-secondary { background: white; color: #1e3a8a; padding: 12px 28px; border-radius: 40px; font-weight: 600; text-decoration: none; border: 1px solid #cbd5e1; transition: 0.2s; }
+.btn-secondary:hover { background: #f8fafc; transform: translateY(-2px); }
+.hero-image { flex: 1; text-align: center; animation: fadeInRight 0.8s ease; }
+.hero-image img { max-width: 100%; border-radius: 32px; box-shadow: 0 20px 30px -12px rgba(0,0,0,0.1); }
+@keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fadeInRight { from { opacity: 0; transform: translateX(40px); } to { opacity: 1; transform: translateX(0); } }
+@media (max-width: 768px) { .hero-grid { flex-direction: column-reverse; text-align: center; } .hero-content h1 { font-size: 2.2rem; } .hero-buttons { justify-content: center; } }

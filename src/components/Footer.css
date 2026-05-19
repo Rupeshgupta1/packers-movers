@@ -1,0 +1,8 @@
+footer { background: #0f172a; color: #cbd5e1; padding: 48px 0 24px; }
+.footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 32px; margin-bottom: 40px; }
+.footer-col h4 { color: white; margin-bottom: 20px; font-size: 1.2rem; }
+.footer-col p, .footer-col a { color: #94a3b8; text-decoration: none; line-height: 1.8; }
+.footer-col a:hover { color: #f59e0b; }
+.social-icons a { display: inline-block; margin-right: 18px; font-size: 1.3rem; color: #cbd5e1; transition: 0.2s; }
+.social-icons a:hover { color: #f59e0b; transform: translateY(-3px); }
+.copyright { text-align: center; border-top: 1px solid #1e293b; padding-top: 24px; font-size: 0.8rem; }

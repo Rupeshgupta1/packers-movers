@@ -1,0 +1,13 @@
+.section-title { text-align: center; margin-bottom: 48px; }
+.section-title h2 { font-size: 2.2rem; font-weight: 800; margin-bottom: 12px; }
+.section-title p { color: #475569; max-width: 600px; margin: 0 auto; }
+.services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px; }
+.service-card { background: white; border-radius: 28px; padding: 32px 24px; text-align: center; transition: all 0.3s ease; box-shadow: 0 10px 20px -5px rgba(0,0,0,0.05); border: 1px solid #eef2f6; }
+.service-card:hover { transform: translateY(-8px); box-shadow: 0 20px 30px -10px rgba(0,0,0,0.1); }
+.service-icon { font-size: 2.5rem; background: linear-gradient(145deg, #eef2ff, #fff); width: 80px; height: 80px; display: flex; align-items: center; justify-content: center; margin: 0 auto 24px; border-radius: 50%; color: #1e3a8a; }
+.service-card h3 { font-size: 1.5rem; margin-bottom: 16px; }
+.service-card p { color: #4b5563; margin-bottom: 20px; }
+.service-link { color: #f59e0b; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; }
+.service-link i { transition: transform 0.2s; }
+.service-link:hover i { transform: translateX(4px); }
+@media (max-width: 768px) { .section-title h2 { font-size: 1.8rem; } }
